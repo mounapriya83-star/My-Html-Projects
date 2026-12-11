@@ -1,0 +1,56 @@
+body {
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #2d3748;
+}
+.title {
+    color: #16325c;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #2d3748;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+th {
+    background-color: #16325c;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    text-align: center;
+}
+td {
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    text-align: center;
+    background-color: #ffffff;
+    font-size: 15px;
+}
+.section-column {
+    background-color: #ebf2fa;
+    font-weight: bold;
+    color: #16325c;
+}
+.average-row td {
+    background-color: #f8fafc;
+    font-weight: bold;
+    color: #000000;
+    border-top: 2px solid #16325c;
+    border-bottom: 3px solid #16325c;
+}
+
+.average-label {
+    text-align: right;
+    padding-right: 50px;
+}

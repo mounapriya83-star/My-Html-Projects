@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: antiquewhite; 
+    font-family: 'Georgia', 'Times New Roman', serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+
+.recipe-card {
+    background-color: floralwhite; 
+    max-width: 800px;
+    width: 100%;
+    padding: 50px 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+.main-title {
+    color: maroon; 
+    font-size: 32px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+
+.recipe-block {
+    margin-bottom: 30px;
+}
+
+
+.section-heading {
+    color: sienna; 
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+    border-bottom: 2px dashed tan; 
+
+
+p, li, dt, dd {
+    color: saddlebrown; 
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+.ingredients-list {
+    list-style-type: disc;
+    padding-left: 25px;
+}
+
+.ingredients-list li {
+    margin-bottom: 6px;
+}
+
+
+.steps-list {
+    list-style-type: none; 
+    counter-reset: steps-counter;
+}
+
+.steps-list > li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 12px;
+}
+
+.steps-list > li::before {
+    counter-increment: steps-counter;
+    content: counter(steps-counter) ". ";
+    position: absolute;
+    left: 0;
+    color: sienna;
+    font-weight: bold;
+}
+
+.sub-steps {
+    list-style-type: disc;
+    padding-left: 25px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+.sub-steps li {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.term-title {
+    font-weight: bold;
+    color: sienna;
+    margin-top: 10px;
+}
+
+.term-desc {
+    font-style: italic;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    color: brown;
+}
+
+.tips-list {
+    list-style-type: none;
+}
+
+.tips-list li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 8px;
+}
+
+.tip-3::before { content: "3. "; position: absolute; left: 0; color: sienna; font-weight: bold; }
+.tip-2::before { content: "2. "; position: absolute; left: 0; color: sienna; font-weight: bold; }
+.tip-1::before { content: "1. "; position: absolute; left: 0; color: sienna; font-weight: bold; }
+}
